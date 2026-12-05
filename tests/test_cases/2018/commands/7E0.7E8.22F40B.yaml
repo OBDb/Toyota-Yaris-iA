@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
-    YARIS_IA_MAP_7E0: 2.6107
-  response: 7E80462F40B12
+    YARIS_IA_MAP_7E0: 2.46566
+  response: 7E80462F40B11
 - expected_values:
     YARIS_IA_MAP_7E0: 14.21382
   response: 7E80462F40B62
