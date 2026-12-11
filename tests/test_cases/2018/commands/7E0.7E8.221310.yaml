@@ -10,5 +10,5 @@ test_cases:
     YARIS_IA_EOT: 41.92
   response: '7E8056213102000'
 - expected_values:
-    YARIS_IA_EOT: 80.42
-  response: 7E8056213102F0A
+    YARIS_IA_EOT: 88.33
+  response: '7E8056213103221'
