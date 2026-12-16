@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221310
 test_cases:
 - expected_values:
-    YARIS_IA_EOT: 4.28
-  response: 7E805621310114C
+    YARIS_IA_EOT: -1.33
+  response: 7E8056213100F1B
 - expected_values:
     YARIS_IA_EOT: 41.92
   response: '7E8056213102000'
