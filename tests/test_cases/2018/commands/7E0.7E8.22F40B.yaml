@@ -4,5 +4,5 @@ test_cases:
     YARIS_IA_MAP_7E0: 2.32062
   response: 7E80462F40B10
 - expected_values:
-    YARIS_IA_MAP_7E0: 14.93901
-  response: 7E80462F40B67
+    YARIS_IA_MAP_7E0: 15.08405
+  response: 7E80462F40B68
